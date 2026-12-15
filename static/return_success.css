@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+        height: 700px;
+    background:
+        linear-gradient(rgba(0, 0, 0, .55), rgba(0, 0, 0, .65)),
+        url("/static/background.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px 100px;
+    justify-content: space-between;
+    display: flex;
+    z-index: 99;
+    align-items: center;
+}
+
+.wrapper h3 {
+    color: white;
+    font-size: 45px;
+    margin-bottom: 10px;
+    filter: drop-shadow(0 1px 1px black)
+}
+
+.wrapper h1 {
+    color: #ffb000;
+    font-size: 57px;
+    line-height: 1.1;
+    margin-bottom: 20px;
+    filter: drop-shadow(0 1px 1px black)
+}
+
+.wrapper {
+    position: relative;
+    width: 700px;
+    padding: 40px;
+    background: rgba(255, 255, 255, .15);
+    border: 2px solid rgba(255, 255, 255, .25);
+    border-radius: 20px;
+    backdrop-filter: blur(7px);
+    box-shadow: 0 0 30px rgba(0, 0, 0, .5);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    transform: scale(1);
+    animation: fadeUp .8s ease;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.wrapper p {
+    color: #fff;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 32px;
+    margin-top: 5px;
+    text-align: center;
+    filter: drop-shadow(0 1px 1px black)
+}
+
+.btn-start {
+    width: 220px;
+    height: 55px;
+    border: none;
+    border-radius: 40px;
+    background: #162938;
+    color: #fefefe;
+    font-size: 18px;
+    cursor: pointer;
+    transition: .4s;
+}
+
+.btn-start:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 20px #162938;
+}
+
+a {
+    text-decoration: none;
+}

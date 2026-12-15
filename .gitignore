@@ -1,0 +1,5 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+houses.db
+static/house_report.pdf

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>House renting system</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='return_house.css') }}">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+</head>
+
+<body>
+    <div class="wrapper">
+
+        <!-- Sidebar -->
+        <div class="sidebar">
+
+            <div class="logo">
+            
+                <i class='bx bxs-home'></i>
+            
+                <div>
+                    <a href="/" class="logo-home">
+                        <h2>House Renting</h2>
+                    </a>
+            
+                    <a href="/dashboard" class="dashboard-panel">
+                        Dashboard
+                    </a>
+                </div>
+            
+            </div>
+
+            <details>
+                <summary>
+                    <div>
+                        <i class='bx bx-buildings'></i>
+                        <span>Management</span>
+                    </div>
+
+                    <i class='bx bx-chevron-down'></i>
+                </summary>
+
+                <a href="/view_houses"><i class='bx bx-building-house'></i> View Houses</a>
+
+                <a href="/add_house"><i class='bx bx-plus-circle'></i> Add House</a>
+
+                <a href="/update_house"><i class='bx bx-edit'></i> Update House</a>
+
+                <a href="/delete_house"><i class='bx bx-trash'></i> Delete House</a>
+
+            </details>
+
+            <details>
+                <summary>
+                    <div>
+                        <i class='bx bx-key'></i>
+                        <span>Rental</span>
+                    </div>
+
+                    <i class='bx bx-chevron-down'></i>
+                </summary>
+
+                <a href="/rent_house"><i class='bx bx-key'></i> Rent House</a>
+
+                <a href="/return_house"><i class='bx bx-undo'></i> Return House</a>
+
+                <a href="/view_rented_houses"><i class='bx bx-list-ul'></i> View Rented Houses</a>
+
+            </details>
+            <!-- <i class='bx bx-search'></i> -->
+
+            <details>
+                <summary>
+                    <div>
+                        <i class='bx bx-search'></i>
+                        <span>Search</span>
+                    </div>
+
+                    <i class='bx bx-chevron-down'></i>
+                </summary>
+
+                <a href="/search_house"><i class='bx bx-search-alt'></i> Search House</a>
+
+            </details>
+
+            <details>
+                <summary>
+                    <div>
+                        <!-- <i class='bx bx-key'></i> -->
+                        <i class='bx bx-bar-chart'></i>
+                        <span>Reports</span>
+                    </div>
+
+                    <i class='bx bx-chevron-down'></i>
+                </summary>
+
+                <a href="/generate_report"><i class='bx bx-file'></i> Generate Report</a>
+
+            </details>
+
+        </div>
+
+
+        <!-- Main Content -->
+        <div class="content">
+
+            <div class="top-bar">
+                <h1>Return House</h1>
+
+                
+            </div>
+
+            <div class="form-container">
+
+                <form action="/return_house_details" method="GET">
+
+                    <div class="input-group full-width">
+
+                        <label>Enter House ID</label>
+
+                        <input type="text" name="house_id" placeholder="Enter House ID" required>
+
+                    </div>
+
+                    <div class="buttons">
+
+                        <button type="submit" class="save-btn">
+                            <!-- <i class='bx bx-search'></i> -->
+                            Search
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
+<!-- <script src="script.js"></script> -->
