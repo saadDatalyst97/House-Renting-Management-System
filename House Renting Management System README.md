@@ -8,7 +8,7 @@ A House Renting Management System developed in Python with a dual-interface arch
 - **Property Management:** Add, update, delete, and search houses by ID, City, or Location.
 - **Rental Operations:** Rent and return houses; status changes between 'Available' and 'Rented' only through valid transitions.
 - **Dashboard & Analytics:** Dashboard showing available vs. rented statistics and recent activity (stored in the database).
-- **Automated Reporting:** Generates a dynamic Pie Chart and exports the report as a PDF.
+- **Automated Reporting:** Generates a dynamic Pie Chart.
 
 ## 🗄️ Database Design
 The schema is defined in `schema.sql` and all SQL queries live in `database.py`:
@@ -35,7 +35,7 @@ Business rules live in `house_renting.py` (no `input()`/`print()` inside), so th
 - **Database:** SQLite (`sqlite3`)
 - **Design:** Object-Oriented Programming (House & HouseRentingSystem classes)
 - **Frontend:** HTML, CSS
-- **Charts & PDF Export:** Matplotlib (Pie Chart), Playwright (PDF)
+- **Charts & PDF:** Matplotlib (Pie Chart), Playwright (PDF)
 - **Testing:** pytest
 
 ## ▶️ How to Run
