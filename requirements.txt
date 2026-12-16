@@ -1,12 +1,4 @@
-sqlite3
-os
-database
 Flask
 matplotlib
 playwright
 pytest
-contextmanager
-render_template
-request
-redirect
-send_file
